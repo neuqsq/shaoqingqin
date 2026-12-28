@@ -309,3 +309,38 @@
 .md-content {
   padding-top: 15px !important;
 }
+/* ==============================
+   网页宽度及字体自适应
+   ============================== */
+
+/* 统一主体模板和顶部导航栏宽度 */
+.md-grid {
+    max-width: 1600px !important;
+    width: 96%;
+}
+
+/* 正文字体自适应 */
+.md-typeset {
+    font-size: clamp(17px, 1vw, 20px);
+    line-height: 1.8;
+}
+
+/* 一级标题 */
+.md-typeset h1 {
+    font-size: 30px;
+}
+
+/* 二级标题 */
+.md-typeset h2 {
+    font-size: 24px;
+}
+
+/* 三级标题 */
+.md-typeset h3 {
+    font-size: 20px;
+}
+
+/* 右侧目录 */
+.md-sidebar--secondary .md-nav__link {
+    font-size: 17px;
+}
